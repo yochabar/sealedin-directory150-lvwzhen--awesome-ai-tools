@@ -41,6 +41,8 @@ Awesome AI Tools of the Future
 - [LiveFaceSwap Desktop](https://livefaceswap.ai/desktop)
 
 ### Code
+
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.
 - [Aident Loadout](https://aident.ai) - Remote MCP that connects coding agents to 400+ Skills through one setup (Vault + Audit).
 - [Agent QA](https://vostride.com/) - The self-improving QA agent for testing web and mobile apps with natural-language tests.
 - [GitHub Copilot](https://github.com/features/copilot)
